@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programa de Stock para Zapatería por Número en Windows (VeriFactu 2027)</title>
+  <meta name="description" content="Cómo controlar el stock de una zapatería por número EU (18 a 50) y color en Windows: curva de tallas, pares sueltos, códigos EAN-13, cambios de talla y VeriFactu 2027.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://relojwallapoper-a11y.github.io/programa-stock-zapateria-windows/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Programa de Stock para Zapatería por Número en Windows (VeriFactu 2027)">
+  <meta property="og:description" content="Control par a par por talla y color, alertas de stock mínimo en números centrales, etiquetas EAN-13 y gestión de cambios de número en mostrador Windows.">
+  <meta property="og:url" content="https://relojwallapoper-a11y.github.io/programa-stock-zapateria-windows/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Programa de Stock para Zapatería por Número en Windows">
+  <meta name="twitter:description" content="Guía práctica de inventario por numeración EU, etiquetado de cajas, rebajas y VeriFactu para zapaterías.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "Programa de Stock para Zapatería por Número en Windows (VeriFactu 2027)",
+        "description": "Guía operativa para gestionar la curva de tallas, pares sueltos, código de barras EAN-13, vales y facturación VeriFactu en zapaterías.",
+        "inLanguage": "es-ES",
+        "datePublished": "2026-12-25",
+        "dateModified": "2026-12-25",
+        "author": {
+          "@type": "Person",
+          "name": "relojwallapoper-a11y"
+        },
+        "mainEntityOfPage": "https://relojwallapoper-a11y.github.io/programa-stock-zapateria-windows/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo controlar el stock de una zapatería por número sin perder pares?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Asignando a cada talla EU (del 18 al 50) y color un identificador propio dentro de la ficha maestra del modelo. Así el dependiente consulta en pantalla en dos segundos qué números quedan en almacén antes de desplazarse."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo evitar que se agoten los números centrales sin avisar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Configurando alertas de stock mínimo por talla. Cuando las tallas con mayor rotación bajan del umbral fijado, el programa muestra un aviso visual para reponer o revisar el pedido antes de perder ventas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué cuesta usar un programa de stock para zapatería en Windows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El Plan Inicio de Carrito5 es gratuito hasta 50 facturas al mes con artículos, números, clientes y proveedores ilimitados en Windows local. Para mayor volumen existe una licencia perpetua de 333 euros en pago único o la alternativa opcional en la nube Cuanube por 99,99 euros al mes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué plazos rigen para VeriFactu en una zapatería?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Según el Real Decreto 1007/2023 vigente, el plazo es el 1 de enero de 2027 para sociedades y el 1 de julio de 2027 para autónomos. Cualquier anuncio de posible aplazamiento a octubre de 2028 no consta publicado en el BOE y no es firme."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+      --border: #d5dee8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 2rem 1.25rem 3.5rem; }
+    header, main {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    h1, h2, h3 { line-height: 1.25; color: #0f172a; }
+    h1 { font-size: 1.95rem; margin: 0 0 0.75rem; }
+    h2 { font-size: 1.38rem; margin-top: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; }
+    p, li { color: #1e293b; }
+    a { color: var(--accent); font-weight: 600; }
+    nav.subnav { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+    nav.subnav a {
+      background: #f1f5f9;
+      padding: 0.45rem 0.85rem;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 6px;
+      margin: 1.25rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.25rem 0;
+      font-size: 0.96rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.7rem 0.85rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f1f5f9; }
+    footer {
+      margin-top: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">TPV Zapaterías y Calzado · Actualizado 25/12/2026</span>
+      <h1>Programa de Stock para Zapatería por Número en Windows</h1>
+      <p>En una tienda de calzado, saber que quedan seis pares de un modelo no sirve si los números centrales ya están agotados en el almacén. Un control de inventario adaptado a zapaterías desglosa cada referencia por talla EU (de la 18 a la 50) y color, agiliza la lectura de cajas con lector USB y mantiene el stock exacto incluso en campañas de rebajas y cambios de número.</p>
+      <nav class="subnav" aria-label="Navegación de la guía">
+        <a href="https://relojwallapoper-a11y.github.io/">Portal raíz de guías TPV</a>
+        <a href="#curva-tallas">Curva de tallas EU</a>
+        <a href="#etiquetas-devoluciones">EAN-13 y devoluciones</a>
+        <a href="#planes-verifactu">Planes y VeriFactu</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="curva-tallas">
+        <h2>1. Control por curva de tallas, pares sueltos y alta rápida de surtidos</h2>
+        <p>Un surtido estándar de 12 pares rara vez reparte igual cada talla: suele concentrar más pares en los números intermedios (como 38 y 39, o 42 y 43) y menos en los extremos. Cuando el software trata el modelo como un único producto genérico, las tallas centrales desaparecen sin aviso previo.</p>
+        <p>Con un <a href="https://www.carrito5.com/programa-stock-zapateria.html">programa de stock para zapatería por número y color</a> instalado localmente en Windows, cada combinación de modelo, color y talla EU recibe su propio identificador interno:</p>
+        <ul>
+          <li><strong>Consulta en mostrador en 2 segundos:</strong> el personal comprueba en pantalla qué números y colores quedan antes de entrar al almacén.</li>
+          <li><strong>Alertas visuales de stock mínimo:</strong> el programa avisa cuando un número clave cae por debajo del umbral configurado.</li>
+          <li><strong>Bloqueo de pares sueltos:</strong> evita vender por error un par descabalado cuando hay un zapato en escaparate o pendiente de emparejar.</li>
+          <li><strong>Carga desde Excel/CSV:</strong> importa albaranes completos de marcas en menos de dos minutos dando de alta toda la matriz de tallas de una vez.</li>
+        </ul>
+      </section>
+
+      <section id="etiquetas-devoluciones">
+        <h2>2. Etiquetas EAN-13, rebajas y cambios de número en mostrador</h2>
+        <p>Muchas cajas llegan del fabricante sin etiqueta de precio o con códigos internos poco legibles. Usar un <a href="https://www.carrito5.com/software-codigo-barras-zapateria.html">software de código de barras EAN-13 para cajas de calzado</a> permite imprimir etiquetas térmicas con referencia, talla, color y precio —o precio tachado y porcentaje en rebajas— para cobrar al instante con pistola USB sin teclear precios.</p>
+        <p>En zapaterías con pocas ventas al día o en temporadas en las que cada venta pesa mucho, atender un cambio de talla sin errores resulta decisivo. Con una <a href="https://www.carrito5.com/ticket-regalo-devoluciones-zapateria.html">gestión de devoluciones, cambios de talla y vales en zapatería</a>, basta pasar el ticket original para reponer automáticamente el número devuelto en stock, descontar la talla nueva o emitir un vale de compra.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Operativa diaria</th>
+              <th>Qué resuelve en almacén y caja</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Rebajas y restos de serie</strong></td>
+              <td>Aplica descuentos por marca, familia o números sueltos residuales mostrando precio anterior y rebajado en el ticket.</td>
+            </tr>
+            <tr>
+              <td><strong>Tickets regalo y cambios</strong></td>
+              <td>Emite ticket sin importe para regalos y traza cada cambio de talla en el historial de facturas rectificativas.</td>
+            </tr>
+            <tr>
+              <td><strong>Trabajo local sin internet</strong></td>
+              <td>La base de datos permanece en el PC Windows del mostrador, de modo que una caída de fibra no detiene los cobros.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="planes-verifactu">
+        <h2>3. Modalidades de licencia y calendario VeriFactu (RD 1007/2023)</h2>
+        <div class="callout">
+          <strong>Plazos vigentes de VeriFactu:</strong> el Real Decreto 1007/2023 establece como fechas vigentes el <strong>1 de enero de 2027</strong> para sociedades y el <strong>1 de julio de 2027</strong> para autónomos. El anuncio sobre un posible aplazamiento a octubre de 2028 no consta publicado en el BOE y no es firme, por lo que conviene confirmarlo con tu asesoría.
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Modalidad en Carrito5</th>
+              <th>Capacidad y alcance</th>
+              <th>Precio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Plan Inicio (Windows local)</strong></td>
+              <td>Hasta 50 facturas al mes; artículos, números, clientes y proveedores ilimitados; preparación VeriFactu AEAT.</td>
+              <td>0 EUR/mes (gratis)</td>
+            </tr>
+            <tr>
+              <td><strong>Licencia perpetua local</strong></td>
+              <td>Facturación y etiquetas EAN-13 ilimitadas en el PC Windows de la tienda; soporte y actualizaciones opcionales.</td>
+              <td>333 EUR pago único</td>
+            </tr>
+            <tr>
+              <td><strong>Cuanube (alternativa nube opcional)</strong></td>
+              <td>Consulta y traspaso de números en tiempo real entre varias sucursales en la nube.</td>
+              <td>99,99 EUR/mes</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <a href="https://relojwallapoper-a11y.github.io/">Volver al portal raíz de guías TPV en GitHub Pages</a> · <a href="./sitemap.xml">Sitemap</a> · <a href="./robots.txt">robots.txt</a>
+    </footer>
+  </div>
+</body>
+</html>
